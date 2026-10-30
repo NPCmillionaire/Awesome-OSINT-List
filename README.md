@@ -738,6 +738,7 @@ You will find a lot of information related to a domain, a IP Address or to an AS
 - [Username Search](https://www.idcrawl.com/username) - Uncover social media profiles and real people behind a username
 - [maigret](https://pypi.org/project/maigret/) - Maigret collect a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages
 - [sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks
+- [sherlock-rs](https://github.com/NPCmillionaire/sherlock-rs) - Rust rewrite of sherlock that checks usernames across sites in parallel, using baseline probes to reduce false positives
 - [sherlockeye](https://www.sherlockeye.io) - Search for any username across 3,000+ sources in seconds
 - [socialscan](https://pypi.org/project/socialscan/) - socialscan offers accurate and fast checks for email address and username usage on online platforms.
 - [socid-extractor](https://pypi.org/project/socid-extractor/) - Extract information about a user from profile webpages / API responses and save it in machine-readable format.
