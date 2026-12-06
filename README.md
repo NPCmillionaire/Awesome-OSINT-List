@@ -737,6 +737,7 @@ You will find a lot of information related to a domain, a IP Address or to an AS
 - [Username Checker](https://analyzeid.com/username/) - Social media username checker. Gather information on the taken username and get a summary of who the person is.
 - [Username Search](https://www.idcrawl.com/username) - Uncover social media profiles and real people behind a username
 - [maigret](https://pypi.org/project/maigret/) - Maigret collect a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages
+- [doxxx](https://github.com/legitbizXYZ/doxxx) - Local-first email and username OSINT CLI and MCP server covering 2,720+ scan vectors with cross-scan pivoting and Hudson Rock breach correlation.
 - [sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks
 - [sherlockeye](https://www.sherlockeye.io) - Search for any username across 3,000+ sources in seconds
 - [socialscan](https://pypi.org/project/socialscan/) - socialscan offers accurate and fast checks for email address and username usage on online platforms.
