@@ -2053,6 +2053,7 @@ about police misconduct in Chicago
 ## PUBLIC RECORDS
 
 - [JudyRecords](https://www.judyrecords.com/) - 740 million US court cases
+- [govint](https://github.com/legitbizXYZ/govint) - Local-first CLI that pivots across 20 US public-records databases (SEC EDGAR, OFAC/CSL, USAspending, GLEIF, FEC, FAA, FARA, ICIJ, PPP, CourtListener) into one entity graph.
 - [CourtListener](https://www.courtlistener.com/) - Search millions of legal decisions by case name, topic, or citation.
 - [Justia](https://www.justia.com/) - Free case law, codes, regulations and legal information.
 - [Case.law](https://case.law/) - Harvard Law School's caselaw access project with millions of US court decisions.
